@@ -12,7 +12,7 @@ Software-engineering in-process capture and analysis tools
 
  * [Hackystat](http://www.hackystat.org)
  * [6thSenseAnalytics](http://6thsenseanalytics.com)
- * [ElectroCodeoGram](http://developer.berlios.de/projects/ecg/). See http://openfacts.berlios.de/index-en.phtml?title=ElectroCodeoGram
+ * [ElectroCodeoGram](http://developer.berlios.de/projects/ecg/)
  * [PRO Metrics](http://www.prom.case.unibz.it/)
  * [Empirical Project Monitor](http://empirical.jp/~epm/ )
  * [Balboa](http://serl.cs.colorado.edu/serl/process/Balboa)

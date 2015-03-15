@@ -6,7 +6,7 @@
  * F. E. Ritter and J. H. Larkin, "Developing Process Models as Summaries of HCI Action Sequences," Human-Computer Interaction, vol. 9, pp. 345-383, 1994.
  * A.L. Wolf and D.S. Rosenblum, [A Study in Software Process Data Capture and Analysis](http://dx.doi.org/10.1109/SPCON.1993.236817), Continuous Software Process Improvement, Second International Conference on the Software Process, 1993. 
 
-== Tools ==
+## Tools
 
 Software-engineering in-process capture and analysis tools
 
@@ -19,18 +19,18 @@ Software-engineering in-process capture and analysis tools
  
 Some tools that capture information about users as they work.
 
- * [http://www.rescuetime.com/ RescueTime]
- * [http://www.slifelabs.com SLife]
- * [http://timesnapper.com/ TimeSnapper]
- * [http://www.mamooba.com/tracktime TrackTime]
+ * [RescueTime](http://www.rescuetime.com/)
+ * [SLife](http://www.slifelabs.com)
+ * [TimeSnapper](http://timesnapper.com/)
+ * [TrackTime](http://www.mamooba.com/tracktime)
 
 Some tools that visualize time-series data:
 
- * [http://www.cs.umd.edu/hcil/patternfinder/ PatternFinder]
- * [http://simile.mit.edu/timeline/ Timeline]
- * [http://timepedia.org Chronoscope]
+ * [PatternFinder](http://www.cs.umd.edu/hcil/patternfinder/)
+ * [Timeline](http://simile.mit.edu/timeline/)
+ * [Chronoscope](http://timepedia.org)
 
 Tools for doing exploratory sequential data analysis (ESDA):
- * [http://ritter.ist.psu.edu/dismal/dismal.html Dismal]
- * [http://acs.ist.psu.edu/dismal/MacShapa.html MacShapa]
- * [http://www.openshapa.org/ OpenShapa] (in development)
+ * [Dismal](http://ritter.ist.psu.edu/dismal/dismal.html)
+ * [MacShapa](http://acs.ist.psu.edu/dismal/MacShapa.html)
+ * [DataVyu](http://datavyu.org/)
